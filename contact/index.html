@@ -612,6 +612,48 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         padding: 64px 20px;
       }
     }
+
+    /* ========================================
+       What happens next (3-step process, beside the form)
+       ======================================== */
+    .split { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 1fr 600px; gap: 56px; align-items: start; }
+    .split .form-wrap { margin: 0; max-width: none; }
+    .nx { margin-top: 8px; position: sticky; top: 32px; }
+    .nx-eyebrow { display: block; font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #00A2FF; margin-bottom: 12px; }
+    .nx-headline { font-size: 30px; font-weight: 800; color: #1B2235; line-height: 1.18; letter-spacing: -0.5px; margin-bottom: 14px; text-wrap: balance; }
+    .nx-sub { font-size: 17px; color: #666666; margin-bottom: 30px; text-wrap: balance; }
+    .nx-steps { list-style: none; display: grid; gap: 16px; position: relative; }
+    .nx-steps::before { content: ""; position: absolute; top: 23px; bottom: 23px; left: 22px; width: 2px; background: #00A2FF; opacity: .35; }
+    .nx-step { position: relative; display: flex; align-items: flex-start; gap: 16px; }
+    .nx-marker { flex: 0 0 46px; width: 46px; height: 46px; border-radius: 999px; background: #1B2235; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 0 6px #FFFFFF, 0 4px 14px rgba(27, 34, 53, .18); position: relative; z-index: 1; }
+    .nx-num { color: #FFFFFF; font-weight: 800; font-size: 18px; line-height: 1; }
+    .nx-card { flex: 1; background: #FFFFFF; border: 1px solid #E6ECF5; border-radius: 16px; padding: 20px 22px 22px; display: grid; grid-template-columns: 40px 1fr; column-gap: 16px;
+      box-shadow: 0 2px 16px rgba(27, 34, 53, .05); transition: transform .4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .4s cubic-bezier(0.16, 1, 0.3, 1); }
+    .nx-card:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(27, 34, 53, .09); }
+    .nx-icon { width: 40px; height: 40px; border-radius: 12px; background: #E6F0FA; display: flex; align-items: center; justify-content: center; grid-row: span 3; }
+    .nx-icon svg, .nx-cta svg { width: 22px; height: 22px; fill: none; stroke: #00A2FF; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .nx-label { display: block; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #7a8299; margin-bottom: 6px; }
+    .nx-title { font-size: 19px; font-weight: 700; color: #1B2235; line-height: 1.25; margin-bottom: 6px; }
+    .nx-body { font-size: 15.5px; line-height: 1.55; color: #444444; }
+    .nx-cta { margin-top: 24px; font-size: 16px; color: #444444; }
+    .nx-cta a { display: flex; align-items: center; gap: 6px; font-weight: 700; color: #F86A3E; margin-bottom: 2px; }
+    .nx-cta a:hover { color: #e55a2e; }
+    .nx-cta a svg { width: 16px; height: 16px; stroke: #F86A3E; stroke-width: 2.2; transform: rotate(90deg); }
+    @media (max-width: 1100px) {
+      .split { grid-template-columns: 1fr; max-width: 640px; gap: 0; }
+      .nx { position: static; margin: 0 0 40px; text-align: center; }
+      .nx-steps { text-align: left; }
+      .nx-card { display: block; }
+      .nx-icon { margin-bottom: 14px; }
+      .nx-cta a { justify-content: center; }
+      .nx-cta a svg { transform: rotate(180deg); }
+    }
+    @media (max-width: 768px) {
+      .nx-headline { font-size: 28px; }
+      .nx-card { padding: 20px 18px 22px; }
+      .nx-step { gap: 14px; }
+    }
   </style>
   <!-- Magellan AI tracking pixel (iHeartMedia radio + podcast attribution) -->
   <script>
@@ -648,6 +690,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="booking-note">We're typically booked out 6+ weeks. Please plan accordingly.<br>Programs start at $64.5k USD.</div>
       </section>
 
+      <div class="split">
+        <aside class="nx" aria-label="What happens next">
+          <span class="nx-eyebrow">What happens next</span>
+          <h2 class="nx-headline">Here's exactly what happens after you submit</h2>
+          <p class="nx-sub">No surprises. You'll know what you're getting, what it costs and when it starts.</p>
+          <ol class="nx-steps">
+          <li class="nx-step">
+            <div class="nx-marker"><span class="nx-num">1</span></div>
+            <div class="nx-card">
+              <div class="nx-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15.5v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.5 5.2 2 2 0 0 1 5.5 3h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.6a2 2 0 0 1-.5 2.1L9.5 10.6a16 16 0 0 0 3.9 3.9l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.6 2.6.7a2 2 0 0 1 1.7 2z"/></svg></div>
+              <span class="nx-label">Step 1</span>
+              <h3 class="nx-title">Intro call</h3>
+              <p class="nx-body">We learn your goals, then show how clients get a 20%+ lift in qualified pipeline.</p>
+            </div>
+          </li>
+          <li class="nx-step">
+            <div class="nx-marker"><span class="nx-num">2</span></div>
+            <div class="nx-card">
+              <div class="nx-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M7 12l3-3 2 2 4-4"/></svg></div>
+              <span class="nx-label">Step 2</span>
+              <h3 class="nx-title">Your custom demo</h3>
+              <p class="nx-body">See exactly what your program looks like, the results to expect, and your benchmark against 250+ sales teams.</p>
+            </div>
+          </li>
+          <li class="nx-step">
+            <div class="nx-marker"><span class="nx-num">3</span></div>
+            <div class="nx-card">
+              <div class="nx-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/><path d="M9 15l2 2 4-4"/></svg></div>
+              <span class="nx-label">Step 3</span>
+              <h3 class="nx-title">Scoping call</h3>
+              <p class="nx-body">We lock in timing, pricing and logistics so your team knows what happens and when.</p>
+            </div>
+          </li>
+          </ol>
+          <p class="nx-cta"><a href="#lets-talk" data-scroll-to-form><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>Start with the form.</a> We'll reach out to set up your intro call.</p>
+        </aside>
       <section class="form-wrap" aria-label="Book a call form">
         <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/embed/v2.js"></script>
         <script>
@@ -658,6 +736,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           });
         </script>
       </section>
+      </div>
 
     </main>
   </div>
