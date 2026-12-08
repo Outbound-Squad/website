@@ -619,12 +619,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .split { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 1fr 600px; gap: 56px; align-items: stretch; }
     .split .form-wrap { margin: 0; max-width: none; }
     .nx { display: flex; flex-direction: column; }
-    .nx-steps { flex: 1; }
     .nx-eyebrow { display: block; font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #00A2FF; margin-bottom: 12px; }
     .nx-headline { font-size: 30px; font-weight: 800; color: #1B2235; line-height: 1.18; letter-spacing: -0.5px; margin-bottom: 14px; text-wrap: balance; }
-    .nx-sub { font-size: 17px; color: #666666; margin-bottom: 30px; text-wrap: balance; }
+    .nx-sub { font-size: 17px; color: #666666; margin-bottom: 22px; text-wrap: balance; }
     .nx-steps { list-style: none; display: flex; flex-direction: column; gap: 16px; }
-    .nx-step { position: relative; display: flex; align-items: flex-start; gap: 16px; flex: 1 1 auto; }
+    .nx-step { position: relative; display: flex; align-items: flex-start; gap: 16px; }
     .nx-step:not(:last-child)::after { content: ""; position: absolute; top: 23px; bottom: -16px; left: 22px; width: 2px; background: #00A2FF; opacity: .35; }
     .nx-marker { flex: 0 0 46px; width: 46px; height: 46px; border-radius: 999px; background: #1B2235; display: flex; align-items: center; justify-content: center;
       box-shadow: 0 0 0 6px #FFFFFF, 0 4px 14px rgba(27, 34, 53, .18); position: relative; z-index: 1; }
@@ -637,14 +636,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .nx-label { display: block; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #7a8299; margin-bottom: 6px; }
     .nx-title { font-size: 19px; font-weight: 700; color: #1B2235; line-height: 1.25; margin-bottom: 6px; }
     .nx-body { font-size: 15.5px; line-height: 1.55; color: #444444; }
-    .nx-note { margin-top: 22px; font-size: 15px; font-weight: 700; color: #F86A3E; text-wrap: balance; }
+    .nx-note { margin: auto 0 0 62px; padding-top: 16px; }
+    .nx-note-box { display: flex; align-items: center; gap: 14px; background: rgba(248, 106, 62, .09); border: 1px solid rgba(248, 106, 62, .32); border-radius: 16px; padding: 14px 18px; text-align: left; }
+    .nx-note-icon { flex: 0 0 36px; width: 36px; height: 36px; border-radius: 12px; background: rgba(248, 106, 62, .14); display: flex; align-items: center; justify-content: center; }
+    .nx-note-icon svg { width: 20px; height: 20px; fill: none; stroke: #F86A3E; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .nx-note-text { font-size: 15.5px; line-height: 1.45; color: #444444; }
+    .nx-note-text strong { display: block; font-weight: 600; color: #F86A3E; }
+    @media (min-width: 1101px) { .split .form-wrap { padding: 36px 40px; } }
     @media (max-width: 1100px) {
       .split { grid-template-columns: 1fr; max-width: 640px; gap: 0; }
-      .nx { margin: 0 0 40px; text-align: center; }
+      .nx { margin: 0 0 16px; text-align: center; }
+      .nx-note { margin: 0; }
       .nx-steps { text-align: left; }
       .nx-card { display: block; }
       .nx-icon { margin-bottom: 14px; }
-      .nx-step { flex: none; }
     }
     @media (max-width: 768px) {
       .nx-headline { font-size: 28px; }
@@ -722,7 +727,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
           </li>
           </ol>
-          <p class="nx-note">We're typically booked out 6+ weeks. Please plan accordingly.</p>
+          <div class="nx-note"><div class="nx-note-box"><div class="nx-note-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div><p class="nx-note-text"><strong>Booked out 6+ weeks</strong>Please plan accordingly.</p></div></div>
         </aside>
       <section class="form-wrap" aria-label="Book a call form">
         <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/embed/v2.js"></script>
