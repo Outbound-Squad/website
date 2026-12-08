@@ -622,8 +622,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .nx-eyebrow { display: block; font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #00A2FF; margin-bottom: 12px; }
     .nx-headline { font-size: 30px; font-weight: 800; color: #1B2235; line-height: 1.18; letter-spacing: -0.5px; margin-bottom: 14px; text-wrap: balance; }
     .nx-sub { font-size: 17px; color: #666666; margin-bottom: 22px; text-wrap: balance; }
-    .nx-steps { list-style: none; display: flex; flex-direction: column; gap: 16px; }
-    .nx-step { position: relative; display: flex; align-items: flex-start; gap: 16px; }
+    .nx-steps { list-style: none; display: flex; flex-direction: column; gap: 16px; flex: 1 1 auto; }
+    .nx-step { position: relative; display: flex; align-items: flex-start; gap: 16px; flex: 1 1 auto; }
+    /* Desktop: any extra column height is shared equally below each step, so card-to-card and card-to-note gaps stay equal */
     .nx-step:not(:last-child)::after { content: ""; position: absolute; top: 23px; bottom: -16px; left: 22px; width: 2px; background: #00A2FF; opacity: .35; }
     .nx-marker { flex: 0 0 46px; width: 46px; height: 46px; border-radius: 999px; background: #1B2235; display: flex; align-items: center; justify-content: center;
       box-shadow: 0 0 0 6px #FFFFFF, 0 4px 14px rgba(27, 34, 53, .18); position: relative; z-index: 1; }
@@ -636,7 +637,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .nx-label { display: block; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: #7a8299; margin-bottom: 6px; }
     .nx-title { font-size: 19px; font-weight: 700; color: #1B2235; line-height: 1.25; margin-bottom: 6px; }
     .nx-body { font-size: 15.5px; line-height: 1.55; color: #444444; }
-    .nx-note { margin: auto 0 0 62px; padding-top: 16px; }
+    .nx-note { margin: 0 0 0 62px; padding-top: 16px; }
     .nx-note-box { display: flex; align-items: center; gap: 14px; background: rgba(248, 106, 62, .09); border: 1px solid rgba(248, 106, 62, .32); border-radius: 16px; padding: 14px 18px; text-align: left; }
     .nx-note-icon { flex: 0 0 36px; width: 36px; height: 36px; border-radius: 12px; background: rgba(248, 106, 62, .14); display: flex; align-items: center; justify-content: center; }
     .nx-note-icon svg { width: 20px; height: 20px; fill: none; stroke: #F86A3E; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -647,6 +648,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .split { grid-template-columns: 1fr; max-width: 640px; gap: 0; }
       .nx { margin: 0 0 16px; text-align: center; }
       .nx-note { margin: 0; }
+      .nx-step, .nx-steps { flex: none; }
       .nx-steps { text-align: left; }
       .nx-card { display: block; }
       .nx-icon { margin-bottom: 14px; }
