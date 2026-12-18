@@ -22,6 +22,8 @@
   Cache-Control: public, max-age=0, must-revalidate
 /privacy-policy/*
   Cache-Control: public, max-age=0, must-revalidate
+/toast/*
+  Cache-Control: public, max-age=0, must-revalidate
 /resources/*
   Cache-Control: public, max-age=0, must-revalidate
 
